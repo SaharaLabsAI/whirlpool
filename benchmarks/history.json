@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T08:36:27Z",
+  "updated_at": "2026-12-25T08:53:44Z",
   "samples": [
     {
       "timestamp": "2026-04-14T09:04:48Z",
@@ -4073,6 +4073,22 @@
       "accepted_transactions": 215675,
       "rejected_submissions": 0,
       "tps": 1168.1416666666667
+    },
+    {
+      "timestamp": "2026-12-25T08:53:43Z",
+      "git_sha": "24b0dca05ad91498a5be352771602ef86a30b1e0",
+      "measurement_window_seconds": 120,
+      "sender_accounts": 10000,
+      "recipient_accounts": 10000,
+      "start_block": 4,
+      "end_block": 3381,
+      "block_count": 3377,
+      "average_block_time_seconds": 0.035534498075214686,
+      "transaction_count": 140296,
+      "submitted_transactions": 221633,
+      "accepted_transactions": 221633,
+      "rejected_submissions": 0,
+      "tps": 1169.1333333333334
     }
   ]
 }
